@@ -21,7 +21,12 @@ npm run dev
 
 ## 📚 Publications 자동 동기화
 
-Publications 페이지는 **ORCID**에서 자동으로 가져옵니다.
+Publications 페이지는 **ORCID + OpenAlex**에서 자동으로 가져옵니다(2026-12-04 개정).
+
+- ORCID 에 있는 논문은 그대로 채택합니다.
+- OpenAlex 에만 있는 논문은 Crossref 저자 목록에 Nam-Yung Park 이 있을 때만 채택합니다(ORCID 에 끝내 안 들어오는 논문 대비).
+- 학회 초록·정정 공지·preprint 는 제외하고, 제외된 후보는 `data/publications-candidates.json` 에 사유와 함께 남습니다.
+- 한 번 올라간 논문은 API 장애로 사라지지 않습니다. 빼려면 `data/publications-policy.json` 의 `exclude`, 자동으로 안 잡히는 논문은 `add` 에 DOI 를 넣습니다.
 
 ### 일회성 셋업
 
@@ -37,7 +42,7 @@ Publications 페이지는 **ORCID**에서 자동으로 가져옵니다.
 
 ### 자동 동작
 
-- **매주 월요일 09:00 KST** 자동 실행 (`.github/workflows/sync-publications.yml`)
+- **매일 09:30 KST** 자동 실행 (`.github/workflows/sync-publications.yml`)
 - ORCID API → `data/publications.json` 갱신
 - 변경 사항 있으면 자동 커밋 → Vercel 자동 재배포
 - 사이트 publications 페이지에 새 논문 자동 반영

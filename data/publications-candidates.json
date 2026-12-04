@@ -1,0 +1,125 @@
+{
+  "checkedAt": "2026-12-04T00:21:17.624Z",
+  "degraded": [],
+  "candidates": [
+    {
+      "doi": "10.1002/ange.202314480",
+      "title": "Intergranular Shielding for Ultrafine‐Grained Mo‐Doped Ni‐Rich Li[Ni 0.96 Co 0.04]O 2 Cathode for Li‐Ion Batteries with High Energy Density and Long Life",
+      "type": "article",
+      "source": "openalex",
+      "reason": "alias of 10.1002/anie.202314480"
+    },
+    {
+      "doi": "10.1002/ange.202319707",
+      "title": "Mechanism Behind the Loss of Fast Charging Capability in Nickel‐Rich Cathode Materials",
+      "type": "article",
+      "source": "openalex",
+      "reason": "alias of 10.1002/anie.202319707"
+    },
+    {
+      "doi": "10.1149/ma2019-02/5/358",
+      "title": "Strategy of Enhancing Energy Density of Layered Ni-Rich Li[Ni1-2xCoxMnx]O2 Cathodes (x = 0.05, 0.1, 0.2)",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2019-03/2/134",
+      "title": "Ni-Rich NCA Cathode with Concentration Gradient for Lithium-Ion Batteries: Li[Ni0.865Co0.120Al0.015]O2",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2020-02173mtgabs",
+      "title": "Comparison of Ni-Rich Li[Ni1 −x−YCoxAly]O2(NCA) Cathodes for Lithium-Ion Batteries Depending on Extent of Microcracks",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2021-01285mtgabs",
+      "title": "Ni-Rich Li[Ni0.9Co0.045Mn0.045Al0.01]O2 (NCMA) Cathode with Optimized Microstructure for Microstrain Control",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2022-023294mtgabs",
+      "title": "A New Approach to Mitigate the Deterioration of Ni-Rich Cathode Materials: Electrolyte Exposure Time",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2022-023324mtgabs",
+      "title": "Advanced Concentration Gradient Cathode Material for Next-Generation Electric Vehicles",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2023-012678mtgabs",
+      "title": "Comprehensive Approach about Time-Relevant Degradation of Ni-Rich Cathode Materials for Electric Vehicles",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2023-022278mtgabs",
+      "title": "Versatile High-Valent Doping Strategy for Cathodes with Extremely High Ni Content",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2023-022356mtgabs",
+      "title": "Capacity Fading Mechanism of Ni-Rich Cathode Materials Focusing on Particle Interior",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2024-011165mtgabs",
+      "title": "Analyzing the Doping Mechanism of High-Valence Element in Ni-Rich Cathode Materials",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2024-025597mtgabs",
+      "title": "Elucidation of the Mechanism behind High-Valence Element Doping in Ni-Rich Cathode Materials",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2024-025659mtgabs",
+      "title": "Suppression of Loss of Fast Charging Capability in Ni-Rich Cathode By Microstructural Modification",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2025-013179mtgabs",
+      "title": "Controlling Primary Particle Size Distribution through Grain Coarsening Inhibition to Supress Microcracks in Ni-Rich Cathodes",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2025-013241mtgabs",
+      "title": "Modifying Ni-Rich Cathode Materials with Co Nanoshells to Improve High-Rate Capability and Durability of Li-Ion Batteries",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    },
+    {
+      "doi": "10.1149/ma2026-013331mtgabs",
+      "title": "High-Energy-Density Bimodal Cathodes via Microstructural Engineering of Primary Particles",
+      "type": "conference-abstract",
+      "source": "openalex",
+      "reason": "conference abstract"
+    }
+  ]
+}

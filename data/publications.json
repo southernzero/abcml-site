@@ -1,8 +1,28 @@
 {
-  "syncedAt": "2026-11-30T08:50:53.668Z",
+  "syncedAt": "2026-12-04T00:21:17.619Z",
   "orcidId": "0000-0002-7626-5801",
-  "count": 37,
+  "count": 40,
   "works": [
+    {
+      "putCode": null,
+      "title": "Composition, Microstructure and Interfacial Design of Cathode Active Materials for All-Solid-State Batteries",
+      "authors": "Hyeok-Won Kwon/Seung-Hun Jeong/Nam-Yung Park",
+      "journal": "Journal of the Korean Battery Society",
+      "year": 2026,
+      "doi": "10.53619/kobs.2026.9.6.2.115",
+      "link": "https://doi.org/10.53619/kobs.2026.9.6.2.115",
+      "source": "openalex+crossref"
+    },
+    {
+      "putCode": null,
+      "title": "Dual-ion modification strategy for high-voltage mid-Ni single-crystal cathode",
+      "authors": "Soo-Been Lee/Geon-Tae Park/Hye-Ji Jeon/Dae-Won Kim/Ho-Jin Hwang/Nam-Yung Park/Kyu-Moon Kim/Yang-Kook Sun",
+      "journal": "Energy Storage Materials",
+      "year": 2026,
+      "doi": "10.1016/j.ensm.2026.105177",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105177",
+      "source": "openalex+crossref"
+    },
     {
       "putCode": 214046854,
       "title": "Fabricating high-energy-density bimodal cathodes using radially oriented rod-shaped primary particles",
@@ -10,7 +30,18 @@
       "journal": "Energy Storage Materials",
       "year": 2026,
       "doi": "10.1016/j.ensm.2025.104761",
-      "link": "https://doi.org/10.1016/j.ensm.2025.104761"
+      "link": "https://doi.org/10.1016/j.ensm.2025.104761",
+      "source": "orcid"
+    },
+    {
+      "putCode": null,
+      "title": "High-Performance LiNiO2 Cathodes through Microstructural Engineering",
+      "authors": "Seong-Eun Park/Nam-Yung Park/Hyeon-Sik Kim/Namjun Cho/Jae-Min Kim/Geon-Tae Park/Jinyong Kim/Yang-Kook Sun",
+      "journal": "ACS Energy Letters",
+      "year": 2026,
+      "doi": "10.1021/acsenergylett.6c02808",
+      "link": "https://doi.org/10.1021/acsenergylett.6c02808",
+      "source": "openalex+crossref"
     },
     {
       "putCode": 214046833,
@@ -19,7 +50,8 @@
       "journal": "Nature Nanotechnology",
       "year": 2026,
       "doi": "10.1038/s41565-025-02092-y",
-      "link": "https://doi.org/10.1038/s41565-025-02092-y"
+      "link": "https://doi.org/10.1038/s41565-025-02092-y",
+      "source": "orcid"
     },
     {
       "putCode": 224253392,
@@ -28,7 +60,8 @@
       "journal": "Advanced Energy Materials",
       "year": 2026,
       "doi": "10.1002/aenm.71455",
-      "link": "https://doi.org/10.1002/aenm.71455"
+      "link": "https://doi.org/10.1002/aenm.71455",
+      "source": "orcid"
     },
     {
       "putCode": 214046601,
@@ -36,8 +69,9 @@
       "authors": "Seo, M.-G./Han, S.-M./Jo, H.-J./Park, G.-T./Kim, G.-H./Park, N.-Y./Sun, Y.-K.",
       "journal": "ACS ENERGY LETTERS",
       "year": 2026,
-      "doi": "10.1021/ACSENERGYLETT.6C00663",
-      "link": "https://doi.org/10.1021/ACSENERGYLETT.6C00663"
+      "doi": "10.1021/acsenergylett.6c00663",
+      "link": "https://doi.org/10.1021/acsenergylett.6c00663",
+      "source": "orcid"
     },
     {
       "putCode": 214046821,
@@ -46,7 +80,8 @@
       "journal": "Nature Energy",
       "year": 2025,
       "doi": "10.1038/s41560-025-01726-8",
-      "link": "https://doi.org/10.1038/s41560-025-01726-8"
+      "link": "https://doi.org/10.1038/s41560-025-01726-8",
+      "source": "orcid"
     },
     {
       "putCode": 214046838,
@@ -55,7 +90,8 @@
       "journal": "Materials Science and Engineering R Reports",
       "year": 2025,
       "doi": "10.1016/j.mser.2025.100945",
-      "link": "https://doi.org/10.1016/j.mser.2025.100945"
+      "link": "https://doi.org/10.1016/j.mser.2025.100945",
+      "source": "orcid"
     },
     {
       "putCode": 214046824,
@@ -64,7 +100,8 @@
       "journal": "Energy Storage Materials",
       "year": 2025,
       "doi": "10.1016/j.ensm.2025.104252",
-      "link": "https://doi.org/10.1016/j.ensm.2025.104252"
+      "link": "https://doi.org/10.1016/j.ensm.2025.104252",
+      "source": "orcid"
     },
     {
       "putCode": 214046843,
@@ -73,7 +110,8 @@
       "journal": "Chemical Reviews",
       "year": 2025,
       "doi": "10.1021/acs.chemrev.5c00441",
-      "link": "https://doi.org/10.1021/acs.chemrev.5c00441"
+      "link": "https://doi.org/10.1021/acs.chemrev.5c00441",
+      "source": "orcid"
     },
     {
       "putCode": 214046817,
@@ -82,7 +120,8 @@
       "journal": "Advanced Energy Materials",
       "year": 2025,
       "doi": "10.1002/aenm.202404593",
-      "link": "https://doi.org/10.1002/aenm.202404593"
+      "link": "https://doi.org/10.1002/aenm.202404593",
+      "source": "orcid"
     },
     {
       "putCode": 214046840,
@@ -91,7 +130,8 @@
       "journal": "ACS Energy Letters",
       "year": 2025,
       "doi": "10.1021/acsenergylett.5c00961",
-      "link": "https://doi.org/10.1021/acsenergylett.5c00961"
+      "link": "https://doi.org/10.1021/acsenergylett.5c00961",
+      "source": "orcid"
     },
     {
       "putCode": 214046806,
@@ -100,7 +140,8 @@
       "journal": "Nature Energy",
       "year": 2025,
       "doi": "10.1038/s41560-025-01852-3",
-      "link": "https://doi.org/10.1038/s41560-025-01852-3"
+      "link": "https://doi.org/10.1038/s41560-025-01852-3",
+      "source": "orcid"
     },
     {
       "putCode": 214046831,
@@ -109,7 +150,8 @@
       "journal": "Energy Storage Materials",
       "year": 2024,
       "doi": "10.1016/j.ensm.2024.103496",
-      "link": "https://doi.org/10.1016/j.ensm.2024.103496"
+      "link": "https://doi.org/10.1016/j.ensm.2024.103496",
+      "source": "orcid"
     },
     {
       "putCode": 214046847,
@@ -118,7 +160,8 @@
       "journal": "ACS Energy Letters",
       "year": 2024,
       "doi": "10.1021/acsenergylett.3c02759",
-      "link": "https://doi.org/10.1021/acsenergylett.3c02759"
+      "link": "https://doi.org/10.1021/acsenergylett.3c02759",
+      "source": "orcid"
     },
     {
       "putCode": 214046855,
@@ -127,7 +170,8 @@
       "journal": "Advanced Energy and Sustainability Research",
       "year": 2024,
       "doi": "10.1002/aesr.202300151",
-      "link": "https://doi.org/10.1002/aesr.202300151"
+      "link": "https://doi.org/10.1002/aesr.202300151",
+      "source": "orcid"
     },
     {
       "putCode": 214046844,
@@ -136,7 +180,8 @@
       "journal": "ACS Energy Letters",
       "year": 2024,
       "doi": "10.1021/acsenergylett.4c02638",
-      "link": "https://doi.org/10.1021/acsenergylett.4c02638"
+      "link": "https://doi.org/10.1021/acsenergylett.4c02638",
+      "source": "orcid"
     },
     {
       "putCode": 214046808,
@@ -145,7 +190,8 @@
       "journal": "Angewandte Chemie International Edition",
       "year": 2024,
       "doi": "10.1002/anie.202319707",
-      "link": "https://doi.org/10.1002/anie.202319707"
+      "link": "https://doi.org/10.1002/anie.202319707",
+      "source": "orcid"
     },
     {
       "putCode": 214046851,
@@ -154,7 +200,8 @@
       "journal": "Chemical Society Reviews",
       "year": 2024,
       "doi": "10.1039/d3cs01110k",
-      "link": "https://doi.org/10.1039/d3cs01110k"
+      "link": "https://doi.org/10.1039/d3cs01110k",
+      "source": "orcid"
     },
     {
       "putCode": 214046859,
@@ -163,7 +210,8 @@
       "journal": "ACS Energy Letters",
       "year": 2024,
       "doi": "10.1021/acsenergylett.4c01397",
-      "link": "https://doi.org/10.1021/acsenergylett.4c01397"
+      "link": "https://doi.org/10.1021/acsenergylett.4c01397",
+      "source": "orcid"
     },
     {
       "putCode": 214046862,
@@ -172,7 +220,8 @@
       "journal": "Advanced Energy Materials",
       "year": 2024,
       "doi": "10.1002/aenm.202400130",
-      "link": "https://doi.org/10.1002/aenm.202400130"
+      "link": "https://doi.org/10.1002/aenm.202400130",
+      "source": "orcid"
     },
     {
       "putCode": 214046857,
@@ -181,7 +230,8 @@
       "journal": "Materials Today",
       "year": 2023,
       "doi": "10.1016/j.mattod.2023.11.006",
-      "link": "https://doi.org/10.1016/j.mattod.2023.11.006"
+      "link": "https://doi.org/10.1016/j.mattod.2023.11.006",
+      "source": "orcid"
     },
     {
       "putCode": 214046858,
@@ -190,7 +240,8 @@
       "journal": "Angewandte Chemie International Edition",
       "year": 2023,
       "doi": "10.1002/anie.202314480",
-      "link": "https://doi.org/10.1002/anie.202314480"
+      "link": "https://doi.org/10.1002/anie.202314480",
+      "source": "orcid"
     },
     {
       "putCode": 214046856,
@@ -199,7 +250,8 @@
       "journal": "ACS Energy Letters",
       "year": 2023,
       "doi": "10.1021/acsenergylett.3c00083",
-      "link": "https://doi.org/10.1021/acsenergylett.3c00083"
+      "link": "https://doi.org/10.1021/acsenergylett.3c00083",
+      "source": "orcid"
     },
     {
       "putCode": 214046810,
@@ -208,7 +260,8 @@
       "journal": "Advanced Energy Materials",
       "year": 2023,
       "doi": "10.1002/aenm.202301530",
-      "link": "https://doi.org/10.1002/aenm.202301530"
+      "link": "https://doi.org/10.1002/aenm.202301530",
+      "source": "orcid"
     },
     {
       "putCode": 214046852,
@@ -217,7 +270,8 @@
       "journal": "Advanced Energy Materials",
       "year": 2023,
       "doi": "10.1002/aenm.202204291",
-      "link": "https://doi.org/10.1002/aenm.202204291"
+      "link": "https://doi.org/10.1002/aenm.202204291",
+      "source": "orcid"
     },
     {
       "putCode": 214046841,
@@ -226,7 +280,8 @@
       "journal": "ACS Energy Letters",
       "year": 2022,
       "doi": "10.1021/acsenergylett.2c01272",
-      "link": "https://doi.org/10.1021/acsenergylett.2c01272"
+      "link": "https://doi.org/10.1021/acsenergylett.2c01272",
+      "source": "orcid"
     },
     {
       "putCode": 214046845,
@@ -235,7 +290,8 @@
       "journal": "Advanced Energy Materials",
       "year": 2022,
       "doi": "10.1002/aenm.202200615",
-      "link": "https://doi.org/10.1002/aenm.202200615"
+      "link": "https://doi.org/10.1002/aenm.202200615",
+      "source": "orcid"
     },
     {
       "putCode": 214046861,
@@ -244,7 +300,8 @@
       "journal": "ACS Energy Letters",
       "year": 2022,
       "doi": "10.1021/acsenergylett.2c02032",
-      "link": "https://doi.org/10.1021/acsenergylett.2c02032"
+      "link": "https://doi.org/10.1021/acsenergylett.2c02032",
+      "source": "orcid"
     },
     {
       "putCode": 214046863,
@@ -253,7 +310,8 @@
       "journal": "ACS Energy Letters",
       "year": 2021,
       "doi": "10.1021/acsenergylett.1c02281",
-      "link": "https://doi.org/10.1021/acsenergylett.1c02281"
+      "link": "https://doi.org/10.1021/acsenergylett.1c02281",
+      "source": "orcid"
     },
     {
       "putCode": 214046807,
@@ -262,7 +320,8 @@
       "journal": "Energy and Environmental Science",
       "year": 2021,
       "doi": "10.1039/d1ee01773j",
-      "link": "https://doi.org/10.1039/d1ee01773j"
+      "link": "https://doi.org/10.1039/d1ee01773j",
+      "source": "orcid"
     },
     {
       "putCode": 214046848,
@@ -271,7 +330,8 @@
       "journal": "ACS Energy Letters",
       "year": 2021,
       "doi": "10.1021/acsenergylett.0c02281",
-      "link": "https://doi.org/10.1021/acsenergylett.0c02281"
+      "link": "https://doi.org/10.1021/acsenergylett.0c02281",
+      "source": "orcid"
     },
     {
       "putCode": 214046849,
@@ -280,7 +340,8 @@
       "journal": "Advanced Energy Materials",
       "year": 2021,
       "doi": "10.1002/aenm.202003767",
-      "link": "https://doi.org/10.1002/aenm.202003767"
+      "link": "https://doi.org/10.1002/aenm.202003767",
+      "source": "orcid"
     },
     {
       "putCode": 214046860,
@@ -289,7 +350,8 @@
       "journal": "Materials Today",
       "year": 2020,
       "doi": "10.1016/j.mattod.2020.01.019",
-      "link": "https://doi.org/10.1016/j.mattod.2020.01.019"
+      "link": "https://doi.org/10.1016/j.mattod.2020.01.019",
+      "source": "orcid"
     },
     {
       "putCode": 214046839,
@@ -298,7 +360,8 @@
       "journal": "Energy Storage Materials",
       "year": 2020,
       "doi": "10.1016/j.ensm.2020.08.013",
-      "link": "https://doi.org/10.1016/j.ensm.2020.08.013"
+      "link": "https://doi.org/10.1016/j.ensm.2020.08.013",
+      "source": "orcid"
     },
     {
       "putCode": 214046853,
@@ -307,7 +370,8 @@
       "journal": "Advanced Energy Materials",
       "year": 2020,
       "doi": "10.1002/aenm.202000495",
-      "link": "https://doi.org/10.1002/aenm.202000495"
+      "link": "https://doi.org/10.1002/aenm.202000495",
+      "source": "orcid"
     },
     {
       "putCode": 214046850,
@@ -316,7 +380,8 @@
       "journal": "ACS Energy Letters",
       "year": 2019,
       "doi": "10.1021/acsenergylett.9b02302",
-      "link": "https://doi.org/10.1021/acsenergylett.9b02302"
+      "link": "https://doi.org/10.1021/acsenergylett.9b02302",
+      "source": "orcid"
     },
     {
       "putCode": 214046842,
@@ -325,7 +390,8 @@
       "journal": "Journal of Power Sources",
       "year": 2019,
       "doi": "10.1016/j.jpowsour.2019.227242",
-      "link": "https://doi.org/10.1016/j.jpowsour.2019.227242"
+      "link": "https://doi.org/10.1016/j.jpowsour.2019.227242",
+      "source": "orcid"
     },
     {
       "putCode": 214046828,
@@ -334,7 +400,8 @@
       "journal": "ACS Energy Letters",
       "year": 2018,
       "doi": "10.1021/acsenergylett.8b01926",
-      "link": "https://doi.org/10.1021/acsenergylett.8b01926"
+      "link": "https://doi.org/10.1021/acsenergylett.8b01926",
+      "source": "orcid"
     }
   ]
 }

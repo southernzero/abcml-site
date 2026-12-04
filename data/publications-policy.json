@@ -1,0 +1,9 @@
+{
+  "_readme": "자동 수집 보정용. add: 자동으로 안 잡히는 본인 논문 DOI(Crossref로 채움). exclude: 사이트에서 뺄 DOI. aliases: 중복 DOI → 대표 DOI.",
+  "add": [],
+  "exclude": [],
+  "aliases": {
+    "10.1002/ange.202319707": "10.1002/anie.202319707",
+    "10.1002/ange.202314480": "10.1002/anie.202314480"
+  }
+}
