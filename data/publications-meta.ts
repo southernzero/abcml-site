@@ -53,6 +53,10 @@ export function formatJournalWithIF(journal: string): string {
 /** DOI → 썸네일 이미지 매핑 (소문자로 비교) */
 export const DOI_IMAGES: Record<string, string> = {
   // 2026
+  '10.1021/acsenergylett.6c02808': '/pubs/2026-7.jpg',
+  '10.1016/j.ensm.2026.105177': '/pubs/2026-6.jpg',
+  '10.53619/kobs.2026.9.6.2.115': '/pubs/2026-5.jpg',
+  '10.1002/aenm.71455': '/pubs/2026-4.jpg',
   '10.1021/acsenergylett.6c00663': '/pubs/2026-3.jpg',
   '10.1038/s41565-025-02092-y': '/pubs/2026-2.jpg',
   '10.1016/j.ensm.2025.104761': '/pubs/2026-1.jpg',
